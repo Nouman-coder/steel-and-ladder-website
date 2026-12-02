@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3E2723" />
+  <meta name="description" content="Explore all 15 verified residential, commercial, plot, and rental listings across Hyderabad by Steel & Ladder Real Estate & Construction." />
+  <title>All 15 Properties | Steel & Ladder Real Estate & Construction</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,500..700;1,500..700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261201" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Steel and Ladder home">
+        <img class="brand-logo-img" src="logo.png" alt="Steel & Ladder Logo" />
+        <span class="brand-name">STEEL <span>&amp;</span> LADDER<small>REAL ESTATE · CONSTRUCTION</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="properties.html" class="active-nav">View all properties</a>
+        <a href="index.html#construction">Construction</a>
+        <a href="index.html#estimator">Estimator</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="btn btn-dark nav-cta" href="index.html">← Back to Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Catalog Hero Banner -->
+    <section class="catalog-hero">
+      <div class="container">
+        <p class="eyebrow light">COMPLETE HYDERABAD PORTFOLIO · ALL 15 LISTINGS</p>
+        <h1>Explore All 15<br><i>Verified Properties.</i></h1>
+        <p class="catalog-hero-copy">Browse our complete collection of houses, villas, plots, apartments, commercial plazas, and rentals across Hyderabad—each with 4 to 5 multi-angle photos.</p>
+
+        <!-- Smart Filter Bar on Catalog Page -->
+        <div class="catalog-filter-bar">
+          <label>
+            <span>Intent</span>
+            <select id="catIntent">
+              <option value="all">All (Buy &amp; Rent)</option>
+              <option value="buy">For Sale (Buy)</option>
+              <option value="rent">For Rent</option>
+            </select>
+          </label>
+          <label>
+            <span>Property Type</span>
+            <select id="catType">
+              <option value="all">All Types</option>
+              <option value="residential">Residential</option>
+              <option value="villa">Villa</option>
+              <option value="commercial">Commercial</option>
+              <option value="plot">Land / Plot</option>
+            </select>
+          </label>
+          <label>
+            <span>Location (Hyderabad)</span>
+            <select id="catLocation">
+              <option value="all">All Hyderabad Areas</option>
+              <option value="Qasimabad">Qasimabad</option>
+              <option value="Wadhu Wah Road">Wadhu Wah Road</option>
+              <option value="Latifabad">Latifabad</option>
+              <option value="Auto Bhan Road">Auto Bhan Road</option>
+              <option value="Citizen Colony">Citizen Colony</option>
+              <option value="Defence">Defence (DHA Hyderabad)</option>
+              <option value="Thandi Sarak">Thandi Sarak</option>
+              <option value="Saddar">Saddar</option>
+              <option value="Hirabad">Hirabad</option>
+              <option value="Kohsar">Kohsar</option>
+              <option value="Naseem Nagar">Naseem Nagar</option>
+              <option value="Hussainabad">Hussainabad</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-dark catalog-reset-btn" id="catResetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full 15 Properties Grid Section -->
+    <section class="section properties-section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow" id="catalogCountLabel">SHOWING ALL 15 PROPERTIES</p>
+            <h2>Complete Property<br><i>Collection.</i></h2>
+          </div>
+          <p class="section-intro">Use the left/right arrows on any property card to browse all 4–5 photos, or click <strong>View Details</strong> for complete specifications and full-screen gallery.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Quick category filter">
+          <button class="filter active" data-filter="all">All Projects</button>
+          <button class="filter" data-filter="ready">Ready to Move</button>
+          <button class="filter" data-filter="villa">Villa</button>
+          <button class="filter" data-filter="building">Under Construction</button>
+          <button class="filter" data-filter="commercial">Commercial</button>
+          <button class="filter" data-filter="rent">For Rent</button>
+        </div>
+
+        <div class="property-grid" id="allPropertiesGrid"></div>
+
+        <!-- Back to Home Page Bottom Action -->
+        <div class="back-home-wrap">
+          <a class="btn btn-dark back-home-btn" href="index.html">← Back to Home Page</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/923199304887?text=Assalam-o-Alaikum%20Steel%20%26%20Ladder%2C%20I%20viewed%20your%2015%20listings%20and%20want%20more%20details." target="_blank" rel="noopener">Discuss on WhatsApp <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Same Professional Footer with Exact Google Map & Working Back to Top -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-left">
+          <a class="brand brand-footer" href="index.html">
+            <img class="brand-logo-img" src="logo.png" alt="Steel & Ladder Logo" />
+            <span class="brand-name">STEEL <span>&amp;</span> LADDER<small>REAL ESTATE · CONSTRUCTION</small></span>
+          </a>
+          <p class="footer-tagline">Thoughtful spaces. Lasting value across Hyderabad.</p>
+
+          <ul class="footer-contact-list">
+            <li>
+              <span class="f-label">OFFICE ADDRESS</span>
+              <span class="f-val">Steel and Ladder, near Sunny CNG, Wadhu Wah Road, Qasimabad, Hyderabad</span>
+            </li>
+            <li>
+              <span class="f-label">PHONE NUMBER</span>
+              <a class="f-val" href="tel:+923199304887">0319-9304887</a>
+            </li>
+            <li>
+              <span class="f-label">EMAIL ADDRESS</span>
+              <a class="f-val" href="mailto:qnouman193@gmail.com">qnouman193@gmail.com</a>
+            </li>
+            <li>
+              <span class="f-label">OFFICE TIMINGS</span>
+              <span class="f-val">Monday – Saturday: 10:00 AM – 9:00 PM (Sunday Closed)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-right">
+          <div class="footer-map-card">
+            <div class="footer-map-head">
+              <span>OUR LOCATION · WADHU WAH ROAD</span>
+              <a href="https://maps.app.goo.gl/GzLShfWHCFccgnVZ7" target="_blank" rel="noopener">Open Google Maps ↗</a>
+            </div>
+            <a class="mini-google-map" href="https://maps.app.goo.gl/GzLShfWHCFccgnVZ7" target="_blank" rel="noopener" aria-label="Click to open Steel and Ladder exact location on Google Maps">
+              <iframe
+                src="https://maps.google.com/maps?q=25.411668,68.338555&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Steel and Ladder Exact Location Map">
+              </iframe>
+              <span class="map-badge-overlay">⌖ Click Map to Open in Google Maps</span>
+            </a>
+          </div>
+
+          <div class="footer-wp-box">
+            <a class="footer-wp-btn whatsapp-link" href="https://wa.me/923199304887?text=Assalam-o-Alaikum%2C%20I%20want%20to%20enquire%20about%20Steel%20and%20Ladder." target="_blank" rel="noopener" aria-label="Chat on WhatsApp 03199304887">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.72 12.72 0 1 0 16.04 3.2Zm0 23.1c-1.94 0-3.84-.52-5.5-1.5l-.4-.24-3.8 1 1.02-3.7-.26-.4a10.35 10.35 0 1 1 8.94 4.84Zm5.68-7.75c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.68.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.19.21-.32.31-.53.1-.21.05-.4-.03-.55-.08-.16-.71-1.7-.97-2.32-.26-.61-.52-.52-.71-.53h-.61c-.21 0-.55.08-.84.4-.29.31-1.1 1.07-1.1 2.6 0 1.54 1.13 3.02 1.29 3.23.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.2 2 .12.61-.09 1.84-.75 2.1-1.48.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.6-.37Z"/></svg>
+              <span>WhatsApp Us: 0319-9304887</span>
+            </a>
+            <button type="button" class="back-top" data-scroll-top>BACK TO TOP ↑</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Steel &amp; Ladder. All rights reserved.</span>
+        <span>Real Estate · Construction · Qasimabad, Hyderabad</span>
+        <a href="index.html" class="footer-home-link">← Back to Home Page</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Logo -->
+  <a class="whatsapp-float" href="https://wa.me/923199304887?text=Assalam-o-Alaikum%2C%20I%20want%20to%20enquire%20about%20Steel%20and%20Ladder." aria-label="Chat with Steel and Ladder on WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3.2A12.7 12.7 0 0 0 5.1 22.35L3.4 28.6l6.4-1.68A12.72 12.72 0 1 0 16.04 3.2Zm0 23.1c-1.94 0-3.84-.52-5.5-1.5l-.4-.24-3.8 1 1.02-3.7-.26-.4a10.35 10.35 0 1 1 8.94 4.84Zm5.68-7.75c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.68.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.19.21-.32.31-.53.1-.21.05-.4-.03-.55-.08-.16-.71-1.7-.97-2.32-.26-.61-.52-.52-.71-.53h-.61c-.21 0-.55.08-.84.4-.29.31-1.1 1.07-1.1 2.6 0 1.54 1.13 3.02 1.29 3.23.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.2 2 .12.61-.09 1.84-.75 2.1-1.48.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.6-.37Z"/></svg>
+  </a>
+
+  <!-- Property Gallery Modal -->
+  <dialog class="property-modal" id="propertyModal">
+    <button class="modal-close" aria-label="Close details">×</button>
+    <div class="modal-gallery">
+      <div class="modal-image" id="modalImage">
+        <button type="button" class="modal-nav prev" id="modalPrevImg" aria-label="Previous photo">‹</button>
+        <button type="button" class="modal-nav next" id="modalNextImg" aria-label="Next photo">›</button>
+        <span class="modal-photo-count" id="modalPhotoCount">1 / 5</span>
+      </div>
+      <div class="modal-thumbs" id="modalThumbs"></div>
+    </div>
+    <div class="modal-content">
+      <p class="eyebrow" id="modalStatus"></p>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-location" id="modalLocation"></p>
+      <strong class="modal-price" id="modalPrice"></strong>
+      <div class="modal-specs" id="modalSpecs"></div>
+      <h3>Overview</h3>
+      <p id="modalDescription"></p>
+      <div class="modal-cta-row">
+        <button type="button" class="btn btn-dark" id="modalInquiry">Enquire about this option <span>↗</span></button>
+        <a class="btn btn-whatsapp" id="modalWhatsapp" href="https://wa.me/923199304887" target="_blank" rel="noopener">WhatsApp 0319-9304887 <span>↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Option / Construction Quick Enquiry Modal -->
+  <dialog class="enquiry-modal" id="enquiryModal">
+    <button type="button" class="modal-close" id="enqCloseBtn" aria-label="Close enquiry modal">×</button>
+    <div class="enq-modal-head">
+      <p class="eyebrow" id="enqTypeBadge">SELECTED OPTION</p>
+      <h2>Request a Quote &amp; Consultation</h2>
+      <p class="enq-sub">Your selected option is pre-filled below. Share your contact details and budget.</p>
+    </div>
+    <form class="enq-modal-form" id="modalEnquiryForm">
+      <label class="wide">
+        <span id="enqSelectLabel">Selected Construction / Property</span>
+        <select id="enqSelectedOption" name="selected_option" required></select>
+      </label>
+      <div class="enq-grid">
+        <label>Your Name *
+          <input type="text" id="enqName" name="name" required placeholder="Enter full name" />
+        </label>
+        <label>Contact No. *
+          <input type="tel" id="enqPhone" name="phone" required placeholder="03XX-XXXXXXX" />
+        </label>
+        <label>Email Address
+          <input type="email" id="enqEmail" name="email" placeholder="name@gmail.com" />
+        </label>
+        <label>WhatsApp No.
+          <input type="tel" id="enqWhatsapp" name="whatsapp" placeholder="03XX-XXXXXXX" />
+        </label>
+        <label class="wide">Your Budget (PKR) *
+          <input type="text" id="enqBudget" name="budget" list="enqBudgetList" required placeholder="e.g. PKR 1.5 Crore / 65 Lac / 80k per month" />
+          <datalist id="enqBudgetList">
+            <option value="PKR 50 Lac – 1 Crore">
+            <option value="PKR 1 Crore – 2 Crore">
+            <option value="PKR 2 Crore – 4 Crore">
+            <option value="PKR 4 Crore+">
+            <option value="PKR 60,000 – 120,000 / month">
+          </datalist>
+        </label>
+        <label class="wide">Additional Requirements (Optional)
+          <textarea id="enqNotes" name="notes" rows="2" placeholder="Plot size, preferred timeline, or questions..."></textarea>
+        </label>
+      </div>
+      <div class="enq-actions">
+        <button type="submit" class="btn btn-dark" id="enqSubmitBtn">Submit Enquiry <span>↗</span></button>
+        <a class="btn btn-whatsapp" id="enqWhatsappSend" href="https://wa.me/923199304887" target="_blank" rel="noopener">Send via WhatsApp <span>↗</span></a>
+      </div>
+      <p class="form-success" id="enqStatus" role="status" hidden></p>
+    </form>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="data.js?v=20261201"></script>
+  <script src="script.js?v=20261201"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+STEEL & LADDER - PHP + MYSQL ADMIN PANEL SETUP
+
+1) XAMPP Control Panel mein Apache aur MySQL Start karein.
+2) Is project folder ko C:\\xampp\\htdocs\\steel-and-ladder mein copy karein.
+3) Browser mein http://localhost/phpmyadmin open karein. Database steel_ladder_db select karein.
+4) Aap pehle se banaye hue 5 tables aur property_images table ko rehne dein. Unka schema is package ke mutabiq hona chahiye.
+5) config/database.php mein database name, username aur password check karein. Default XAMPP mein user root aur password blank hota hai.
+6) Browser mein http://localhost/steel-and-ladder/setup-admin.php open karein. Apna admin username aur strong password (kam az kam 10 characters) create karein.
+7) Account banne ke foran baad setup-admin.php delete kar dein.
+8) Admin login: http://localhost/steel-and-ladder/admin/login.php
+9) Website: http://localhost/steel-and-ladder/index.html
+
+IMPORTANT DATABASE TABLES / COLUMNS EXPECTED:
+admin_users(id, username, password, created_at)
+inquiries(id, name, phone, email, interest, message, status, created_at)
+construction_feedback(id, name, phone, category, message, status, created_at)
+properties(id, title, intent, category, property_type, price, location, area, bedrooms, bathrooms, description, status, created_at)
+construction_projects(id, title, category, location, description, status, created_at)
+property_images(id, property_id, image_path, created_at)
+
+This version saves the contact and construction feedback forms to MySQL and provides admin login, dashboard, inquiry status updates, feedback status updates, property add/edit/delete, and project add/edit/delete.
+
+NOTE: Property and project CRUD currently manages database records in the admin panel. The public website's existing 15 demo listings are still loaded from data.js; connecting public property cards to MySQL is the next integration step. Image upload management is also not included in this first admin build, although the property_images table is ready.
+
+Security: Do not upload setup-admin.php to a live server after creating the admin. For live hosting, change the database credentials, use HTTPS, keep PHP updated, and configure backups. Do not use the local XAMPP root account on a public server.
